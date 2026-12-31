@@ -1,9 +1,9 @@
 #import "template.typ": book
 
 #show: book.with(
-  title: "Your Novel",
-  subtitle: "A Novel",
-  author: "Your Name",
+  title: "Who am I?",
+  subtitle: "A Philsophical Inquiry",
+  author: "Ramana Maharshi",
   version: "draft",
   repo: "https://github.com/your-name/your-novel",
 )

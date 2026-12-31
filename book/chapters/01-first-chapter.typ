@@ -1,5 +1,5 @@
-= First Chapter
+= The Self
 
-Write your story here. Leave an empty line between paragraphs.
+The question, "Who am I?" is not meant to be answered, but to _dissolve_ the one who asks.
 
-"Straight quotes become curly ones," she said. _This is italic._
+After negating all that is perceived, as _not this_, _not this_, that Awareness alone which remains — that I am. 
