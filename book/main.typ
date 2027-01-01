@@ -4,7 +4,7 @@
   title: "Who am I?",
   subtitle: "A Philsophical Inquiry",
   author: "Ramana Maharshi",
-  version: "draft",
+  version: "0.1",
   repo: "https://github.com/your-name/your-novel",
 )
 
