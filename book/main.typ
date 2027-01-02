@@ -5,6 +5,13 @@
   subtitle: "A Novel",
   author: "Your Name",
   version: "draft",
+  cover: (
+    image: none,      // e.g. "assets/cover.jpg"
+    layout: "below",  // "below" the title, or "full" page
+    width: 100%,      // size of a "below" image
+    opacity: 100%,    // lower fades into the page
+    ink: none,        // title page text colour, e.g. white
+  ),
   repo: "https://github.com/your-name/your-novel",
 )
 
